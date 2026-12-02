@@ -149,6 +149,13 @@
     writeJSON(STORAGE.open, state.open);
   }
 
+  function stateHasData(value) {
+    if (!value) return false;
+    return ["progress", "quiz", "flashcards", "open"].some((key) =>
+      value[key] && Object.keys(value[key]).length > 0
+    );
+  }
+
   function remotePayload() {
     return {
       version: 1,
@@ -202,7 +209,7 @@
         ? envelope.state
         : (envelope && (envelope.progress || envelope.quiz || envelope.flashcards || envelope.open) ? envelope : null);
 
-      if (remoteState) {
+      if (remoteState && (stateHasData(remoteState) || !stateHasData(state))) {
         state.progress = remoteState.progress || {};
         state.quiz = remoteState.quiz || {};
         state.flashcards = remoteState.flashcards || {};
