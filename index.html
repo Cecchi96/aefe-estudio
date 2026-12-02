@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aula de estudio para Análisis Económico-Financiero de Empresas. Once clases con teoría, formulario, práctica y repaso. FCEyS, UNMDP.">
+  <meta name="theme-color" content="#f7f3ea">
+  <title>AEFE · Aula de estudio</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("aefe-mockup-theme");
+        const theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css?v=19">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Recorrido de la materia">
+      <div class="sidebar__inner" id="sidebarInner"></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim" data-action="close-menu"></div>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar__inner" id="topbarInner"></div>
+      </header>
+
+      <main class="main" id="contenido" tabindex="-1">
+        <div id="view"></div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <div>
+            <strong>Análisis Económico-Financiero de Empresas · Asignatura 408</strong>
+            Universidad Nacional de Mar del Plata · Facultad de Ciencias Económicas y Sociales · 2026
+          </div>
+          <div class="site-footer__version">
+            Versión de estudio 1.0 · 11 clases<br>
+            Basado en las presentaciones de la cátedra y la bibliografía citada.
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <button class="scroll-top" id="scrollTop" type="button" data-action="scroll-top" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>
+  </button>
+
+  <div class="search-overlay" id="searchOverlay" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+      <div class="search-panel__head">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+        <label class="sr-only" for="searchInput" id="searchTitle">Buscar en el aula</label>
+        <input id="searchInput" type="search" placeholder="Buscar un concepto, una fórmula o una clase…" autocomplete="off" spellcheck="false">
+        <kbd>Esc</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+      <div class="search-panel__foot">
+        <span><kbd>↑</kbd><kbd>↓</kbd> para navegar</span>
+        <span><kbd>Enter</kbd> para abrir</span>
+        <span><kbd>Esc</kbd> para cerrar</span>
+      </div>
+    </div>
+  </div>
+
+  <dialog id="mockupDialog" aria-labelledby="mockupDialogTitle">
+    <div class="dialog__inner">
+      <h2 id="mockupDialogTitle">Versión de estudio AEFE</h2>
+      <p>Las <strong>once clases</strong> están desarrolladas con contenido basado en las presentaciones de la cátedra y en la bibliografía citada. La Clase 08 · Rentabilidad quedó como modelo de profundidad y de formato.</p>
+      <ul>
+        <li>Los textos de teoría son una explicación original basada en las diapositivas y la bibliografía citada.</li>
+        <li>Las fórmulas y los números del caso RENDA se tomaron de la presentación del Capítulo 6.</li>
+        <li>Los PDFs de clase, la guía de TP y las planillas sí están enlazados. Los libros de la bibliografía se citan, pero no se enlazan porque no están en la carpeta.</li>
+        <li>El progreso, el quiz y las flashcards se guardan solo en este navegador.</li>
+      </ul>
+      <p class="small muted">El objetivo es estudiar la materia con una lectura guiada, práctica y repaso.</p>
+      <div class="dialog__actions">
+        <button class="btn btn--primary" type="button" data-action="close-dialog">Entendido</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="focus-exit" type="button" data-action="focus" aria-label="Salir de concentración">
+    Salir de concentración
+  </button>
+
+  <script src="storage.js" data-app="aefe"></script>
+  <script src="assets/data.js?v=19"></script>
+  <script src="assets/charts.js?v=19"></script>
+  <script src="content/clase-01.js?v=1"></script>
+  <script src="content/clase-02.js?v=1"></script>
+  <script src="content/clase-03.js?v=1"></script>
+  <script src="content/clase-04.js?v=1"></script>
+  <script src="content/clase-05.js?v=1"></script>
+  <script src="content/clase-06.js?v=1"></script>
+  <script src="content/clase-07.js?v=1"></script>
+  <script src="content/clase-09.js?v=1"></script>
+  <script src="content/clase-10.js?v=1"></script>
+  <script src="content/clase-11.js?v=1"></script>
+  <script src="assets/app.js?v=19"></script>
+</body>
+</html>
