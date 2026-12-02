@@ -87,7 +87,7 @@ En la versión publicada, los botones de archivos locales muestran un aviso. En 
 2. Sumar el caso Metalfor / trabajo grupal.
 3. Implementar anotaciones y, si se quiere, sincronizarlas con Supabase.
 4. Revisar fechas 09–11 con la cátedra.
-5. Agregar el tile de AEFE al hub y deployar el hub.
+5. Definir si se agregan comentarios/feedback como en Teoría de la Firma y Econometría.
 
 ## Cuidados
 
